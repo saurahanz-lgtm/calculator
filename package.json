@@ -1,0 +1,12 @@
+{
+  "name": "web-calculator",
+  "version": "1.0.0",
+  "description": "A beautiful web-based calculator",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server"
+  },
+  "keywords": ["calculator", "web", "tool"],
+  "author": "",
+  "license": "MIT"
+}
